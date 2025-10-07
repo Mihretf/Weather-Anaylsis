@@ -3,10 +3,10 @@ from backend.db import execute_query as execute_query_cleaned  # use cleaned DB
 from datetime import datetime
 import pytz
 
-def daily_aggregate(city_id, date):
+def daily_summary(city_id, date):
     # Fetch records from the cleaned DB
     records = execute_query_cleaned(
-        "SELECT * FROM current_weather WHERE city_id=%s AND date=%s",
+        "SELECT * FROM cleaned_weather_db WHERE city_id=%s AND date=%s",
         (city_id, date)
     )
     if not records:

@@ -13,7 +13,7 @@ DB = {
   'PORT': int(os.getenv('DB_PORT',5432)),       # Database port (default: 5432 for PostgreSQL)
   'NAME': os.getenv('DB_NAME','weatherdb'),     # Database name (default: weatherdb)
   'USER': os.getenv('DB_USER','postgres'),      # Database user (default: postgres)
-  'PASS': os.getenv('DB_PASS','postgres'),      # Database password (default: postgres)
+  'PASSWORD': os.getenv('DB_PASSWORD','postgres'),      # Database password (default: postgres)
 }
 
 # === Cities & Time Zones ===

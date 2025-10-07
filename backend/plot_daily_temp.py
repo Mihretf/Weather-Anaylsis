@@ -10,7 +10,7 @@ CITIES = [
     (4, "Tokyo")
 ]
 
-@task
+@task # tells prefect that is a task unit
 def process_city(city_id, city_name):
     plot_daily_weather_separate(city_id, date.today(), city_name)
 

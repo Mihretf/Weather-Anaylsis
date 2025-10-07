@@ -50,7 +50,7 @@ def run_ingest():
         city_id = get_city_id(city["name"], city["country"])
         current = data["current"]
         execute_query(
-            """INSERT INTO current_weather 
+            """INSERT INTO current_weather
             (city_id, date, time, temp_c, wind_speed_kph, wind_deg, humidity_perc, cloud_perc, precip_mm) 
             VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)
             ON CONFLICT(city_id,date,time) DO NOTHING""",
